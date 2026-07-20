@@ -43,6 +43,12 @@ The fix is to reframe around the **work**, not the **people**. Instead of going 
 
 This is the single highest-leverage change most teams can make to their standup. It shifts the meeting from "twelve status reports" to "one shared plan for the day," and it naturally exposes items that have sat untouched for three days — the ones a person-by-person round would happily hide.
 
+```mermaid
+flowchart LR
+  D["Done"] --> IR["In Review"] --> IP["In Progress"] --> TD["To Do"]
+```
+*The standup's discussion order — start near Done and walk back, not person by person.*
+
 ## 4. The four anti-patterns (and how to defuse each)
 
 | Anti-pattern | What it looks like | Why it's harmful | Defuse it by… |
@@ -96,6 +102,14 @@ WIP ≤ 4:    [In Progress: 🟦🟦🟦🟦]  [Done: ✅✅✅]  → a steady s
 ### Swarming
 
 The natural partner of a WIP limit is **swarming**: when an item is blocked or when someone finishes and the WIP limit blocks them from starting something new, they go *help finish* an in-progress item rather than starting a fresh one. "Finish what's started before you start something new" is the whole discipline in one sentence.
+
+```mermaid
+flowchart TD
+  A["Developer finishes a task"] --> B{"Is the WIP limit reached"}
+  B -- Yes --> C["Swarm an in-progress item instead of starting new"]
+  B -- No --> D["Pull the next item from the Sprint Backlog"]
+```
+*What a developer does next once WIP limits are in play.*
 
 We enforce WIP limits concretely on the GitHub Projects board in Lecture 3 (and GitHub even supports a column item-limit).
 

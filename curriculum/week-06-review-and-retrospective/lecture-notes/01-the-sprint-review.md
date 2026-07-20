@@ -68,6 +68,16 @@ Scrum caps the review at **4 hours for a one-month sprint** (scale down proporti
 | 5. Context shift | 5 min | Market/budget/priority changes since planning. What's different now? |
 | 6. Next | 5 min | PO sketches likely next priorities out loud (this is *not* Sprint Planning). |
 
+```mermaid
+flowchart TD
+  A["Frame: restate sprint goal"] --> B["Demo: show done items live"]
+  B --> C["Not done: honest gaps"]
+  C --> D["Feedback: stakeholders react"]
+  D --> E["Context shift: what changed"]
+  E --> F["Next: PO sketches priorities"]
+```
+*The six-segment flow of a healthy Sprint Review agenda.*
+
 Two boundaries people blur:
 
 - The review is **not** where you commit to the next sprint's scope — that's Sprint Planning. The review *informs* it.

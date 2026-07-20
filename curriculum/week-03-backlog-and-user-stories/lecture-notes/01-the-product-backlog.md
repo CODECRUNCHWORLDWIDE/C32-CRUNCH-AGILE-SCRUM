@@ -59,6 +59,14 @@ A healthy backlog is not uniformly detailed. The top is sharp; the bottom is fuz
 
 The top items are the ones you'll pull into the next sprint or two, so they must be small, detailed, and ready. Items near the bottom might be a single sentence — an epic like "billing" or "mobile app" — because detailing them now would be waste. You might reorder them, merge them, or delete them before you ever build them. **Detailing work you may never do is one of Agile's classic wastes.**
 
+```mermaid
+flowchart TD
+  A["Small ready stories - next 1 to 2 sprints"] --> B["Medium items - some detail"]
+  B --> C["Epics - one line each"]
+  C --> D["Raw ideas and notes - far future"]
+```
+*The backlog pyramid: detail decreases as items sink toward the bottom.*
+
 ## 4. Refinement: the continuous gardening of the backlog
 
 **Backlog refinement** (older books say "grooming") is the ongoing activity of keeping the top of the backlog healthy. It is *not* one of Scrum's five events — there's no fixed ceremony required — but the Scrum Guide expects it to happen continuously. In practice many teams book a recurring session (often ~1 hour per week, or ~5–10% of capacity) plus ad-hoc conversations.
@@ -69,6 +77,16 @@ Refinement does four things:
 2. **Splits** items that are too big to fit a sprint into smaller stories (you'll learn how in Lecture 3).
 3. **Estimates** items so the PO can order by cost as well as value (you'll learn estimation in Week 4).
 4. **Re-orders and prunes** — promotes newly urgent work, demotes stale work, deletes items that no longer make sense.
+
+```mermaid
+flowchart LR
+  A["Top of backlog"] --> B["Add detail"]
+  B --> C["Split large items"]
+  C --> D["Estimate"]
+  D --> E["Reorder and prune"]
+  E --> A
+```
+*Refinement is a continuous loop that keeps the top of the backlog Ready.*
 
 A refinement session is a *conversation*, not a PO handing down decrees. The Developers ask "why?" and "what about…?"; the PO explains the intent; together they surface the acceptance criteria and the risks. The output is a top-of-backlog where the next several items are **Ready** (Lecture 3's Definition of Ready).
 

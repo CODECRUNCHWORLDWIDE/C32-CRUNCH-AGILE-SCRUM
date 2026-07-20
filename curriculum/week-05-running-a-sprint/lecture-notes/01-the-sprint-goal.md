@@ -69,6 +69,16 @@ The Sprint Goal is produced in **Sprint Planning**, the event that starts every 
 2. **What can be done this sprint?** → Developers pull backlog items they believe will meet the goal, using velocity and capacity as guides (that's Week 4's material).
 3. **How will the chosen work get done?** → Developers decompose enough of the top items into a plan they trust.
 
+```mermaid
+flowchart LR
+  A["Why is this sprint valuable"] --> B["Craft one Sprint Goal"]
+  B --> C["What can be done this sprint"]
+  C --> D["Pull items that serve the goal"]
+  D --> E["How will the work get done"]
+  E --> F["Decompose the top items into a plan"]
+```
+*The three Sprint Planning topics, in order — the goal disciplines everything after it.*
+
 The Sprint Goal comes out of topic 1 and then *disciplines* topics 2 and 3. Items get pulled **because** they serve the goal — not the goal reverse-engineered from whatever items happened to be at the top of the backlog.
 
 > **Sequencing note:** it is fine, and common, for the goal to be drafted first and refined as the team sees what actually fits. What is *not* fine is finishing planning without a goal because "we'll just do the top of the backlog."
@@ -110,6 +120,17 @@ The rule the Scrum Guide gives you is quietly powerful: **"No changes are made t
 - **Killing the sprint entirely:** only the **Product Owner** can **cancel** a sprint, and only when the Sprint Goal becomes obsolete. This is rare and expensive; don't reach for it.
 
 The Scrum Master's job here is not to say yes or no to scope — it's to make sure the conversation happens at the right level, with the right people, against the goal.
+
+```mermaid
+flowchart TD
+  A["Mid-sprint change requested"] --> B{"Does it endanger the Sprint Goal"}
+  B -- No --> C["Developers replan freely no permission needed"]
+  B -- Yes --> D{"What is actually changing"}
+  D -- "Which items serve the goal" --> E["Developers decide continuously"]
+  D -- "Scope of the goal itself" --> F["Product Owner and Developers agree together"]
+  D -- "Goal is now obsolete" --> G["Only the Product Owner can cancel the sprint"]
+```
+*Who gets to move which line, once a change threatens the Sprint Goal.*
 
 ## 7. Protecting the sprint in practice
 

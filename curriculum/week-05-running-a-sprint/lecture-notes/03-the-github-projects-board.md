@@ -12,6 +12,15 @@ The mental model matters, because it's different from a plain Trello board:
 - The same item can appear in many projects and views. The board is not the source of truth for the item; **the issue is.** The board is a *lens*.
 - You choose the **layout**: **Board** (Kanban columns), **Table** (spreadsheet), or **Roadmap** (timeline). Same data, three ways to look at it.
 
+```mermaid
+flowchart LR
+  I["Issues and pull requests"] --> P["Project custom fields"]
+  P --> V1["Board view"]
+  P --> V2["Table view"]
+  P --> V3["Roadmap view"]
+```
+*One set of items and fields, viewed three different ways — the board is a lens, not the source of truth.*
+
 That "fields + views over issues" model is the whole reason Projects scales from a solo repo to a large org without you rebuilding your data.
 
 ## 2. Issues as sprint items
@@ -68,6 +77,12 @@ The default board ships with **Todo / In Progress / Done**. That's fine to start
 | **Done** | Meets the Definition of Done | Merged + acceptance criteria pass |
 
 Columns in GitHub Projects are just the values of a **single-select field** (usually named `Status`). To model the flow above, edit the `Status` field and set its options to `Sprint Backlog`, `In Progress`, `In Review`, `Done`. Group the Board view by `Status` and each option becomes a column; dragging a card between columns just changes the field.
+
+```mermaid
+flowchart LR
+  A["Sprint Backlog"] --> B["In Progress"] --> C["In Review"] --> D["Done"]
+```
+*The flow columns should model — each arrow is a queue where time can hide.*
 
 Two design rules:
 

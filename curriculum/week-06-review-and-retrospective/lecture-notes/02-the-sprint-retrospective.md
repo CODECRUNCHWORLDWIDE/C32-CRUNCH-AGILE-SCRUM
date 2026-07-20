@@ -55,6 +55,15 @@ Almost every good retro, whatever the format, follows the five phases from *Agil
 | 4. **Decide what to do** | Pick a *small* number of improvements. Assign owners. | 15 min |
 | 5. **Close** | Summarize commitments; a quick check on the retro itself. | 5 min |
 
+```mermaid
+flowchart LR
+  A["Set the stage"] --> B["Gather data"]
+  B --> C["Generate insight"]
+  C --> D["Decide what to do"]
+  D --> E["Close"]
+```
+*The five phases every retro format fits inside.*
+
 The **format** you choose (next section) is mostly a way to structure phases 2–3 — how you gather data and generate insight. Phase 4 (decide) is where retros live or die, and it's the whole subject of Lecture 3.
 
 ## 4. Four formats worth knowing cold

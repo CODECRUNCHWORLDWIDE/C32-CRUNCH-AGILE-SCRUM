@@ -6,6 +6,18 @@
 
 Here is the single idea that makes Projects click: **a project is a table of items, and a board is just one way to look at that table.** If you've used Airtable or Notion databases, you already have the model. If you've only used a Trello-style board, you need to unlearn something: the cards are not the truth. The *rows* are the truth. The board, the table, and the roadmap are all **views** — different lenses on the same rows. Change an item in one view and it changes in all of them, because there is only one underlying dataset.
 
+```mermaid
+flowchart TD
+  Items["Project items - the rows"] --> Board["Board view"]
+  Items --> Table["Table view"]
+  Items --> Roadmap["Roadmap view"]
+  Board -.-> Items
+  Table -.-> Items
+  Roadmap -.-> Items
+```
+
+*Board, table, and roadmap are three lenses on the same underlying rows; an edit in any view updates them all.*
+
 This is why the current product is called "the new Projects" (internally, Projects v2). The old **classic Projects** was a literal board — columns of cards, and that was all it was. It's deprecated: you can't create new classic projects, and GitHub is sunsetting the ones that remain. Everything in this course uses the new Projects. If a tutorial tells you to "add a column to your project board," it's describing the classic product; ignore it.
 
 | | Classic Projects (deprecated) | The new Projects |

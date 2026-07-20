@@ -23,6 +23,15 @@ Work through these questions about the specific team. Each nudges you toward one
 
 If most answers land in the left column, run **Scrum**. If most land right, run **Kanban**. If they split — which is common — you want a hybrid.
 
+```mermaid
+flowchart TD
+  A["Answer the six questions for this team"] --> B{"Where do most answers land"}
+  B -->|"Mostly left column"| C["Run Scrum"]
+  B -->|"Mostly right column"| D["Run Kanban"]
+  B -->|"Split roughly evenly"| E["Run Scrumban"]
+```
+*Working the decision framework's six questions down to a process choice.*
+
 ### Scrumban: the honest hybrid
 
 **Scrumban** is not a cop-out; it's often the correct answer. The usual recipe:
@@ -95,6 +104,14 @@ LeSS and SAFe are philosophical opposites: SAFe adds structure to control scale;
 | Philosophy | Add structure to control scale | Remove structure to preserve agility | Repeat the Scrum pattern fractally |
 | Biggest risk | Heavyweight "Agile theater" | Org won't make the real changes | Meeting overload |
 | Enterprise adoption | Highest | Moderate | Moderate |
+
+```mermaid
+flowchart TD
+  A["Scaling philosophy"] --> B["SAFe: add structure to control scale"]
+  A --> C["LeSS: remove structure to preserve agility"]
+  A --> D["Scrum at Scale: repeat the Scrum pattern fractally"]
+```
+*Three opposite philosophies for the same coordination problem.*
 
 **The meta-point for your career:** when someone proposes a scaling framework, the useful questions are not "is SAFe good or bad?" They are: *What specific coordination problem are we trying to solve? Is it actually a scaling problem, or a communication/architecture problem in disguise? What's the lightest thing that could solve it? And are we willing to make the organizational changes this framework assumes?* A team that can't ship with one Scrum team will not be saved by fifty. Scaling frameworks coordinate healthy teams; they do not create them.
 

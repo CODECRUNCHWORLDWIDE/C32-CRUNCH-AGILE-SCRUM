@@ -22,6 +22,15 @@ The canonical waterfall sequence looks like this:
 
 Each phase has a "gate." You do not start Design until Requirements is signed off. You do not start Implementation until Design is signed off. The signatures are the point — they create accountability and a paper trail. On a big government or defense contract in 1985, that paper trail was how you got paid.
 
+```mermaid
+flowchart LR
+  A["Requirements"] -->|"sign-off gate"| B["Design"]
+  B -->|"sign-off gate"| C["Implementation"]
+  C -->|"sign-off gate"| D["Verification"]
+  D -->|"sign-off gate"| E["Maintenance"]
+```
+*Waterfall's gated phases — each stage must be signed off before the next can begin.*
+
 The seductive logic: *measure twice, cut once.* Fixing a mistake in requirements costs pennies; fixing it after the system ships costs a fortune. So spend heavily up front to get requirements perfect, and the rest follows cleanly. If you've ever built a house, this feels obviously correct — you don't pour the foundation and then decide where the kitchen goes.
 
 ## 3. The Royce misreading (important history)

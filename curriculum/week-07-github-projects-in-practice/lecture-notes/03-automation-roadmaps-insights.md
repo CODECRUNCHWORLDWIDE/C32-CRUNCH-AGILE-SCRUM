@@ -163,6 +163,18 @@ Here's the whole automation stack on one board:
 4. **Auto-archive** clears Done items older than two weeks (Tier 1).
 5. The **roadmap view** shows the quarter; the **board view** shows the sprint; the **Insights burn-up** shows progress.
 
+```mermaid
+flowchart LR
+  A["New type/bug issue filed"] --> B["Auto-add to project"]
+  B --> C["Status: Todo"]
+  C --> D["Work happens"]
+  D --> E["Issue closed or PR merged"]
+  E --> F["Status: Done"]
+  F --> G["Auto-archive after two weeks"]
+```
+
+*The chained built-in workflows that let a board maintain itself with no manual dragging.*
+
 Nobody maintains this. That's the goal. You'll build exactly this in the mini-project.
 
 ## 8. Check yourself

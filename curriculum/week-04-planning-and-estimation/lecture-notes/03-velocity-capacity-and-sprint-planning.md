@@ -95,6 +95,13 @@ The **focus factor** (roughly 0.6–0.8 for most teams) accounts for the fact th
 
 > Capacity is a *sanity check on the forecast*, not a second estimation system. Don't drown Sprint Planning in a spreadsheet. A quick "are we roughly a normal Sprint, or a light one?" is usually enough once velocity is stable.
 
+```mermaid
+flowchart LR
+  A["Velocity average of recent Sprints"] --> B["Capacity adjusted for this Sprint availability"]
+  B --> C["Sprint Backlog selection stop near capacity"]
+```
+*How measured velocity narrows down to what one specific Sprint can hold.*
+
 ## 4. Forecast vs. commitment — the distinction that saves teams
 
 This is the most important idea in the lecture, and the one most often botched.
@@ -151,6 +158,13 @@ Only pull items that are **ready** (clear acceptance criteria, sized, no blockin
 ### Topic 3 — *How* will the work get done? → the plan
 
 The Developers break the selected stories into the tasks needed to meet the Definition of Done. This produces the **Sprint Backlog** = Sprint Goal + selected items + the plan to deliver them. Task-level breakdown is the team's own business; it doesn't need points.
+
+```mermaid
+flowchart TD
+  A["Topic 1 PO proposes value, team crafts the Sprint Goal"] --> B["Topic 2 Developers select the Sprint Backlog using velocity and capacity"]
+  B --> C["Topic 3 Developers plan the tasks to reach Definition of Done"]
+```
+*The three questions Sprint Planning answers, in order.*
 
 ### A note on the Definition of Done
 

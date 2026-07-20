@@ -98,6 +98,18 @@ Two gates bracket a story's life. They are different, and confusing them causes 
 | **Applies to** | one story | every story (it's a team-wide standard) |
 | **Example items** | has a clear value, has AC, is estimated, is small, dependencies known | code reviewed, tests pass, merged, docs updated, deployed to staging |
 
+```mermaid
+flowchart LR
+  A["Story idea"] --> B{"Definition of Ready gate"}
+  B -->|Not ready| C["Refine further"]
+  C --> B
+  B -->|Ready| D["Sprint - build the story"]
+  D --> E{"Definition of Done gate"}
+  E -->|Not done| D
+  E -->|Done| F["Shipped"]
+```
+*Two gates bracket a story's life: Definition of Ready lets it into a sprint, Definition of Done lets it out.*
+
 A sample **Definition of Ready** (customize per team):
 
 ```
@@ -156,6 +168,15 @@ Take a story that's really a *sequence* and slice off each step. Ship the skelet
   5. Receive a confirmation email.
 
 Ship #4 first as a bare "place order" (address hard-coded, free shipping only, cash on delivery) to prove the flow end-to-end, then add the others. Each step is a usable increment.
+
+```mermaid
+flowchart LR
+  A["Enter shipping address"] --> B["Choose shipping method"]
+  B --> C["Enter payment details"]
+  C --> D["Review and place order"]
+  D --> E["Receive confirmation email"]
+```
+*Splitting the checkout epic by workflow step, each step shippable on its own.*
 
 ### Split 2 — By data / operations (CRUD or variations)
 

@@ -79,6 +79,15 @@ Kanban says: **put a number at the top of each column, and never exceed it.** Fo
 
 `In Progress` is capped at 3. It's full. Nobody may pull #12 into it until one of #7, #9, or #10 moves out. This feels *wrong* the first time — you have idle capacity and a full column, and the rule says stop starting new work. That discomfort is the point. It forces the team to ask a better question: instead of "what can I start?", the question becomes **"what can I do to help finish something already in flight?"**
 
+```mermaid
+flowchart TD
+  A["Column at its WIP limit"] -->|"Yes"| B["Help finish an item already in flight"]
+  A -->|"No"| C["Pull a new item into the column"]
+  B --> D["An item moves out to the next column"]
+  D --> C
+```
+*Stop starting, start finishing: what a full WIP-limited column tells you to do next.*
+
 ### Why limiting WIP actually helps
 
 Three mechanisms, each real:

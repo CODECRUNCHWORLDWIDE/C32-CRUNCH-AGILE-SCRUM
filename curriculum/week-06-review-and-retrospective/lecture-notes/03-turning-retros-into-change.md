@@ -110,6 +110,15 @@ The follow-through loop:
 3. **Review it at the *next* retro, first thing.** Before gathering new data, spend 5 minutes on: *did last sprint's actions happen? did they help?* This single habit is what separates teams that improve from teams that spin.
 4. **Close the loop out loud.** "We shipped the coverage gate; integration bugs dropped from 6 to 1." Celebrating a *completed improvement* trains the team that retros are worth the hour.
 
+```mermaid
+flowchart TD
+  A["Carry into this sprint board"] --> B["Surface at daily scrum"]
+  B --> C["Review at next retro first"]
+  C --> D["Close the loop out loud"]
+  D --> A
+```
+*The follow-through loop that turns action items into credibility.*
+
 | Retro state | What the team believes |
 |-------------|------------------------|
 | Actions written, never revisited | "Retros are theater." |

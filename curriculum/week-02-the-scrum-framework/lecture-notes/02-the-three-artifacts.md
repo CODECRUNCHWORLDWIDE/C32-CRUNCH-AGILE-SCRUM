@@ -117,6 +117,14 @@ PRODUCT BACKLOG ── commitment: PRODUCT GOAL ── (the whole journey)
 
 Read top to bottom: the Product Goal is the horizon; each Sprint the team pulls a slice off the Product Backlog into a Sprint Backlog under a single Sprint Goal; the Developers turn that into an Increment that meets the Definition of Done; the done Increment moves the product a step closer to the Product Goal. Then the loop runs again.
 
+```mermaid
+flowchart LR
+  PB["Product Backlog - commitment Product Goal"] --> SB["Sprint Backlog - commitment Sprint Goal"]
+  SB --> INC["Increment - commitment Definition of Done"]
+  INC -.->|"moves product toward the Goal"| PB
+```
+*Each artifact nests inside the next, each kept honest by its own commitment.*
+
 Read as commitments, the three answer three timescales of the same question — *are we making real progress?*
 
 | Timescale | Artifact | Commitment | "Progress" means |

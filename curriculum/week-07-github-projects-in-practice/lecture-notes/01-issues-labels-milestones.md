@@ -45,6 +45,18 @@ The core idea: labels answer **orthogonal questions**, and you should be able to
 
 Three axes cover 90% of what teams need. A healthy issue has one label from each: `type/bug` + `priority/p1` + `area/auth`. That's readable at a glance and it filters perfectly.
 
+```mermaid
+flowchart TD
+  A["A healthy issue"] --> B["type/bug"]
+  A --> C["priority/p1"]
+  A --> D["area/auth"]
+  B --> E["Readable, filterable issue"]
+  C --> E
+  D --> E
+```
+
+*One label from each orthogonal axis combines into a single issue that filters cleanly.*
+
 Beyond the three axes, keep a **small** set of meta/status labels for workflow signals that don't fit an axis:
 
 | Label | Meaning |

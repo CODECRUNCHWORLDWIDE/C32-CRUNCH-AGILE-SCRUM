@@ -86,6 +86,23 @@ Here's a full round for one story. In a real team it's 6–10 people; you'll sim
 
 The output you care about is **not just the number.** It's everything that surfaced in steps 6–7: the hidden dependency the low voter didn't know about, the "oh, we already have a helper for that" the high voter didn't know about. Planning poker is a **knowledge-sharing engine** disguised as an estimation game.
 
+```mermaid
+sequenceDiagram
+  participant PO as Product Owner
+  participant Dev as Developers
+  PO->>Dev: Read the story and acceptance criteria
+  Dev->>PO: Ask clarifying questions
+  Dev->>Dev: Privately pick a card
+  Dev->>Dev: Reveal simultaneously
+  alt Everyone agrees
+    Dev->>PO: Record the number, next story
+  else Estimates diverge
+    Dev->>Dev: Highest and lowest voters explain reasoning
+    Dev->>Dev: Re-vote
+  end
+```
+*One round of planning poker, from reading the story to a recorded estimate.*
+
 ### 4.1 Reaching consensus without forever
 
 You do not need unanimity. Practical stopping rules:

@@ -16,6 +16,13 @@ Ron Jeffries described a story with three Cs:
 
 The card is a *placeholder* — a promise that the team will talk about this thing when the time comes. That is why stories are short. A traditional requirement tries to be complete and unambiguous on paper so it can be handed off. A story assumes the people building it will be in the room to ask questions, so it can stay small. If your "stories" are three paragraphs of specification, you've written requirements and stapled a template to them.
 
+```mermaid
+flowchart LR
+  A["Card - short reminder"] --> B["Conversation - real detail happens here"]
+  B --> C["Confirmation - acceptance criteria"]
+```
+*A story moves from a short card, through conversation, to confirmation criteria.*
+
 ## 2. The canonical form
 
 The template Rachel Davies popularized at Connextra, now near-universal:
@@ -134,6 +141,18 @@ Epic: Wishlists
   ├─ Story: Remove an item from a wishlist
   └─ Story: Move a wishlist item into the cart
 ```
+
+```mermaid
+flowchart TD
+  A["Epic - Wishlists"] --> B["Story - Save an item to a wishlist"]
+  A --> C["Story - View my wishlist"]
+  A --> D["Story - Remove an item from a wishlist"]
+  A --> E["Story - Move a wishlist item into the cart"]
+  B --> F["Task - add wishlist items table"]
+  B --> G["Task - add save endpoint"]
+  B --> H["Task - add save control to product page"]
+```
+*An epic splits into stories, and each story splits into implementation tasks.*
 
 Two rules that resolve most confusion:
 

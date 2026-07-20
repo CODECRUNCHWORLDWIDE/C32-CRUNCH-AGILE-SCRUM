@@ -106,6 +106,18 @@ For tiny work, the *values* still apply (ship early, welcome change, keep it sim
 | Safety-critical / regulated | Change is costly by design; certification demands traceability | Rigorous, plan-driven verification (often hybrid) |
 | Tiny / solo project | Coordination machinery has no one to coordinate | Just the values; skip the ceremonies |
 
+```mermaid
+flowchart TD
+  A["New project"] --> B{"Is scope and price fixed by contract"}
+  B -->|"Yes"| C["Poor fit - use up front planning"]
+  B -->|"No"| D{"Is it safety critical or regulated"}
+  D -->|"Yes"| E["Poor fit - use hybrid rigorous verification"]
+  D -->|"No"| F{"Is it a tiny or solo project"}
+  F -->|"Yes"| G["Skip the ceremonies - keep the values"]
+  F -->|"No"| H["Agile fits well"]
+```
+*Where Agile fits well versus where its core assumptions break down.*
+
 ## 4. The nuance that separates pros from cargo-cultists
 
 Notice the pattern across all three: Agile fits when **change is cheap and requirements are uncertain**; it fits poorly when **change is expensive or requirements are genuinely fixed**. That single sentence is the most useful thing in this lecture. It's not "Agile good, waterfall bad." It's "match the process to the shape of the risk."

@@ -15,6 +15,15 @@ Watch what happens to that sentence over the next 48 hours:
 
 Nobody lied. The estimate was honest. But time-based estimates are read as promises, and they are built on a prediction humans are demonstrably bad at making. This lecture is about *why* they fail and what to do instead.
 
+```mermaid
+flowchart TD
+  A["Developer thinks two days if nothing goes wrong"] --> B["Manager hears two days done Thursday"]
+  B --> C["Estimate becomes a commitment nobody agreed to"]
+  C --> D["Something goes wrong, item takes four days"]
+  D --> E["Developer is late against a number they invented"]
+```
+*How an honest duration guess quietly turns into a broken promise.*
+
 ## 2. Three reasons hour estimates fail systematically
 
 These aren't "your team is bad at estimating" problems. They are structural. Even excellent engineers hit all three.
@@ -121,6 +130,13 @@ Points are not a Scrum *rule* — the Scrum Guide doesn't mention them. They are
 - **Backlog refinement:** the Product Owner and Developers size items so the backlog is "ready" enough to plan.
 - **Sprint Planning:** the team uses points + velocity to decide how much to pull in (Lecture 3).
 - **Forecasting / roadmapping:** summed points ÷ velocity gives a range of Sprints to finish an epic.
+
+```mermaid
+flowchart LR
+  A["Backlog refinement PO and Developers size items"] --> B["Sprint Planning team uses points plus velocity"]
+  B --> C["Forecasting and roadmapping points divided by velocity gives a Sprint range"]
+```
+*Where story points plug into the Scrum machinery, from sizing to forecasting.*
 
 Everything downstream this week depends on the mental shift you just made: **estimate size, measure time.** Get that backwards and nothing else works.
 

@@ -18,6 +18,15 @@ Together these people are the **Scrum Team**. The Guide caps a Scrum Team at aro
 
 Hold onto one rule for the whole lecture: **one accountability can be held by a person who also does other work, but the accountability itself never disappears.** A Developer can also be the Scrum Master. That is legal. What is *not* legal is "nobody owns the backlog" or "we don't really have a Scrum Master." When an accountability has no owner, the work it protects rots.
 
+```mermaid
+flowchart TD
+  ST["Scrum Team - one team, no sub-teams"]
+  ST --> PO["Product Owner - accountable for value"]
+  ST --> SM["Scrum Master - accountable for way of working"]
+  ST --> DEV["Developers - accountable for the Increment"]
+```
+*Three accountabilities inside one Scrum Team - no reporting lines between them.*
+
 ## 2. The Product Owner — accountable for value
 
 The Product Owner (PO) is a **single person** — not a committee, not a "product council." The Guide is blunt about this because value dies by consensus. If ten stakeholders each get a veto, the backlog becomes a random walk.

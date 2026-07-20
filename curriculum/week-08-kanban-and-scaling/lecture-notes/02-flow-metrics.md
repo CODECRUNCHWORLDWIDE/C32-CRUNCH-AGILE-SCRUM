@@ -28,6 +28,14 @@ They differ only in the *start* clock:
 
 The gap between them is **queue time**: how long the request sat in the backlog before anyone touched it. If your lead time is 30 days but your cycle time is 3 days, your team is fast but your backlog is a 27-day waiting room — the fix is prioritization and intake, not making developers type faster. If lead time and cycle time are nearly equal, work starts almost the moment it's requested, and any slowness is in the doing.
 
+```mermaid
+flowchart LR
+  A["Item requested"] -->|"Queue time"| B["Work started"]
+  B -->|"Cycle time"| C["Item delivered"]
+  A -.->|"Lead time"| C
+```
+*Lead time covers the whole wait; cycle time only starts once the team picks the item up.*
+
 ```
    requested            started                     delivered
       │                    │                            │

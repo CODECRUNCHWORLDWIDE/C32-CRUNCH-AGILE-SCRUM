@@ -118,6 +118,20 @@ Now assemble it. Read this as one continuous cycle, not five separate meetings:
                                  next Sprint begins immediately
 ```
 
+```mermaid
+flowchart LR
+  PB["Product Backlog"] --> SP["Sprint Planning"]
+  SP --> SB["Sprint Backlog"]
+  SB --> DS["Daily Scrum - repeats each day"]
+  DS --> SB
+  SB --> INC["Increment"]
+  INC --> SR["Sprint Review"]
+  SR --> AB["Adapted Product Backlog"]
+  AB --> RETRO["Sprint Retrospective"]
+  RETRO --> PB
+```
+*The Sprint loop - Planning builds the plan, the Daily Scrum re-plans it, Review and Retrospective feed the next Sprint.*
+
 Each event closes a feedback loop at a different tempo:
 
 | Loop | Tempo | Inspect | Adapt |

@@ -104,6 +104,18 @@ Agile is not just "work in small chunks." It's "work in small chunks *and use wh
 
 The Manifesto tells you *what to value*. It does not tell you *what to do on Monday morning*. That's deliberate — and it's why the rest of C32 exists. Scrum, Kanban, and XP are concrete frameworks that operationalize these values into roles, events, and practices. The values are the "why"; the frameworks are the "how."
 
+```mermaid
+flowchart TD
+  A["Four values"] --> B["Twelve principles"]
+  B --> C["Scrum"]
+  B --> D["Extreme Programming"]
+  B --> E["Kanban"]
+  C --> F["Daily team practices"]
+  D --> F
+  E --> F
+```
+*The values are the why, the frameworks are the how, and daily practices are what a team actually does on Monday morning.*
+
 This is also why "doing Agile" and "being agile" diverge. A team can run every Scrum ceremony — stand-ups, sprints, retros — and still be rigid, un-collaborative, and afraid of change. That's "doing Agile" while violating the Manifesto. The ceremonies are worthless if the values underneath them are absent. Keep this in mind for the rest of the course: the practices are a means, never the point.
 
 ## 7. Check yourself

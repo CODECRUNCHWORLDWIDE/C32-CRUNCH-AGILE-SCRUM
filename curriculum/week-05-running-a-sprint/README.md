@@ -18,6 +18,14 @@ By the end of this week, you will be able to:
 - **Build** a GitHub Projects board: columns that model your real flow, issues as sprint items, and a board view that a stakeholder can read.
 - **Read** a burndown and a burnup chart well enough to tell "on track" from "in trouble" by mid-sprint.
 
+## Standards this week meets
+
+| Bar | What this week is measured against |
+| --- | --- |
+| University | `CS 3733` — Plan and run an iteration: set its goal, coordinate the team daily, and keep progress visible and current. |
+| Industry | Run the board a team actually works from — issues carrying acceptance criteria and estimates, a work-in-progress limit you respect, and a daily re-plan the moment an item sticks. |
+| Beyond the bar | The sprint is operated rather than described: five simulated days, one item deliberately stuck for two of them, a burndown updated each day and a board screenshot per day as the evidence the sprint was run — `mini-project/README.md` |
+
 ## Prerequisites
 
 - **Weeks 1–4 of C32** complete. You should have a backlog of INVEST user stories and a first sprint's worth of estimates (story points, planning poker, a velocity guess).

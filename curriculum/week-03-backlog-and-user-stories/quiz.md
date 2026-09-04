@@ -11,6 +11,13 @@ Fourteen questions — multiple-choice and short-answer. Lectures closed. Aim fo
 - C) They mean exactly the same thing.
 - D) Prioritized is a newer term that replaced ordered.
 
+<details>
+<summary>Answer</summary>
+
+**B** — ordered = a strict sequence with no ties, so "what's next?" has exactly one answer. Prioritizing (High/Med/Low) leaves ties.
+
+</details>
+
 ---
 
 **Q2.** Who is accountable for the *order* of the Product Backlog?
@@ -20,9 +27,23 @@ Fourteen questions — multiple-choice and short-answer. Lectures closed. Aim fo
 - C) The Product Owner.
 - D) Whoever created the item.
 
+<details>
+<summary>Answer</summary>
+
+**C** — the Product Owner. Others may contribute items and suggest order, but the PO owns the order.
+
+</details>
+
 ---
 
 **Q3.** Spell out **DEEP**. (Short answer — four words.)
+
+<details>
+<summary>Answer</summary>
+
+**D**etailed appropriately, **E**mergent, **E**stimated, **P**rioritized (ordered).
+
+</details>
 
 ---
 
@@ -33,9 +54,23 @@ Fourteen questions — multiple-choice and short-answer. Lectures closed. Aim fo
 - C) Detailed appropriately.
 - D) Prioritized.
 
+<details>
+<summary>Answer</summary>
+
+**C** — Detailed *appropriately*: detailed at the top, vague at the bottom.
+
+</details>
+
 ---
 
 **Q5.** Write the canonical user-story template. (Short answer — three clauses.)
+
+<details>
+<summary>Answer</summary>
+
+**As a** \<persona\>, **I want** \<goal/capability\>, **so that** \<value/reason\>.
+
+</details>
 
 ---
 
@@ -46,6 +81,13 @@ Fourteen questions — multiple-choice and short-answer. Lectures closed. Aim fo
 - C) …I want to save items, so that I can find them again without re-searching.
 - D) …I want dark mode, so that the app has dark mode.
 
+<details>
+<summary>Answer</summary>
+
+**C** — the value is a real benefit (find items again), not a restated feature.
+
+</details>
+
 ---
 
 **Q7.** In INVEST, the **T** stands for Testable. A story fails **T** when…
@@ -55,9 +97,23 @@ Fourteen questions — multiple-choice and short-answer. Lectures closed. Aim fo
 - C) it's too big for a sprint.
 - D) the *how* is left open.
 
+<details>
+<summary>Answer</summary>
+
+**B** — you can't write objective pass/fail criteria. (A is Independent, C is Small, D is Negotiable.)
+
+</details>
+
 ---
 
 **Q8.** "As a user I want the app to be fast." Which INVEST letter does this most clearly fail, and why? (Short answer.)
+
+<details>
+<summary>Answer</summary>
+
+**T (Testable)** — "fast" has no measurable target, so you can't write a pass/fail test. (Some also accept it fails *Small*/vague-estimable; the cleanest answer is Testable — fix by giving a target like "results in under 1s".)
+
+</details>
 
 ---
 
@@ -68,9 +124,23 @@ Fourteen questions — multiple-choice and short-answer. Lectures closed. Aim fo
 - C) A task is bigger than a story.
 - D) A story is written in code; a task is written in English.
 
+<details>
+<summary>Answer</summary>
+
+**B** — story = user-visible value, PO-owned; task = implementation step, Developer-owned, usually created at sprint planning.
+
+</details>
+
 ---
 
 **Q10.** "An epic is just a story that got too big to build." True or false, and in one sentence, what do you do about it?
+
+<details>
+<summary>Answer</summary>
+
+**True.** Split it into small, individually valuable vertical stories. "Epic" is a status (too big), not a separate species.
+
+</details>
 
 ---
 
@@ -81,6 +151,13 @@ Fourteen questions — multiple-choice and short-answer. Lectures closed. Aim fo
 - C) Then.
 - D) And.
 
+<details>
+<summary>Answer</summary>
+
+**A** — Given sets up context/precondition. When = the action. Then = the observable outcome.
+
+</details>
+
 ---
 
 **Q12.** You split "As a shopper I want to check out and pay" into: (1) build the database schema, (2) build the payment API, (3) build the checkout UI. What's wrong with this split?
@@ -89,6 +166,13 @@ Fourteen questions — multiple-choice and short-answer. Lectures closed. Aim fo
 - B) It's a horizontal split by technical layer; no single slice is shippable or valuable on its own.
 - C) There are too many slices.
 - D) It should have used Given/When/Then.
+
+<details>
+<summary>Answer</summary>
+
+**B** — it's a horizontal split by technical layer; nothing ships until all three land and no slice delivers value alone. Split vertically instead.
+
+</details>
 
 ---
 
@@ -99,32 +183,24 @@ Fourteen questions — multiple-choice and short-answer. Lectures closed. Aim fo
 - C) DoR is for bugs; DoD is for stories.
 - D) DoD comes before DoR.
 
+<details>
+<summary>Answer</summary>
+
+**B** — DoR is the entry gate ("clear enough to start?"); DoD is the exit gate ("truly finished?").
+
+</details>
+
 ---
 
 **Q14.** Name the three splitting patterns from Lecture 3 and give a one-word example axis for each. (Short answer.)
 
----
-
-## Answer key
-
 <details>
-<summary>Reveal after attempting</summary>
+<summary>Answer</summary>
 
-1. **B** — ordered = a strict sequence with no ties, so "what's next?" has exactly one answer. Prioritizing (High/Med/Low) leaves ties.
-2. **C** — the Product Owner. Others may contribute items and suggest order, but the PO owns the order.
-3. **D**etailed appropriately, **E**mergent, **E**stimated, **P**rioritized (ordered).
-4. **C** — Detailed *appropriately*: detailed at the top, vague at the bottom.
-5. **As a** \<persona\>, **I want** \<goal/capability\>, **so that** \<value/reason\>.
-6. **C** — the value is a real benefit (find items again), not a restated feature.
-7. **B** — you can't write objective pass/fail criteria. (A is Independent, C is Small, D is Negotiable.)
-8. **T (Testable)** — "fast" has no measurable target, so you can't write a pass/fail test. (Some also accept it fails *Small*/vague-estimable; the cleanest answer is Testable — fix by giving a target like "results in under 1s".)
-9. **B** — story = user-visible value, PO-owned; task = implementation step, Developer-owned, usually created at sprint planning.
-10. **True.** Split it into small, individually valuable vertical stories. "Epic" is a status (too big), not a separate species.
-11. **A** — Given sets up context/precondition. When = the action. Then = the observable outcome.
-12. **B** — it's a horizontal split by technical layer; nothing ships until all three land and no slice delivers value alone. Split vertically instead.
-13. **B** — DoR is the entry gate ("clear enough to start?"); DoD is the exit gate ("truly finished?").
-14. **By workflow** (axis: steps), **by data/operations** (axis: CRUD or data variations), **by effort/simple-first** (axis: happy path first, hard parts later). SPIDR-style patterns like *business rule* or *spike* are also acceptable.
+**By workflow** (axis: steps), **by data/operations** (axis: CRUD or data variations), **by effort/simple-first** (axis: happy path first, hard parts later). SPIDR-style patterns like *business rule* or *spike* are also acceptable.
 
 </details>
 
 **Scoring:** 12+ → move to the mini-project. 9–11 → re-read the lecture behind each miss. <9 → re-read Lectures 2 and 3 from the top before continuing.
+
+---

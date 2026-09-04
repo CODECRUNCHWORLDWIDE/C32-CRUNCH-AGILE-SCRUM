@@ -1,6 +1,5 @@
 # Week 4 — Quiz
 
-Thirteen questions. Lectures closed. Aim for 11/13 before moving to Week 5. Answer key at the bottom.
 
 ---
 
@@ -11,6 +10,13 @@ Thirteen questions. Lectures closed. Aim for 11/13 before moving to Week 5. Answ
 - C) The seniority of the developer assigned.
 - D) The business value of the story.
 
+<details>
+<summary>Answer</summary>
+
+**B** — a relative size blending effort, complexity, and uncertainty. Not hours, not value.
+
+</details>
+
 ---
 
 **Q2.** The *planning fallacy* refers to the tendency to:
@@ -19,6 +25,13 @@ Thirteen questions. Lectures closed. Aim for 11/13 before moving to Week 5. Answ
 - B) Under-estimate task durations by imagining the best-case path.
 - C) Refuse to estimate at all.
 - D) Estimate in points instead of hours.
+
+<details>
+<summary>Answer</summary>
+
+**B** — we imagine the best-case path and ignore the base rate of things going wrong.
+
+</details>
 
 ---
 
@@ -29,6 +42,13 @@ Thirteen questions. Lectures closed. Aim for 11/13 before moving to Week 5. Answ
 - C) Precision should fall as size rises — you can't tell a 21 from a 22.
 - D) It makes velocity look higher.
 
+<details>
+<summary>Answer</summary>
+
+**C** — growing gaps stop you pretending to precision the size doesn't support.
+
+</details>
+
 ---
 
 **Q4.** In planning poker, everyone reveals their card **simultaneously** in order to:
@@ -37,6 +57,13 @@ Thirteen questions. Lectures closed. Aim for 11/13 before moving to Week 5. Answ
 - B) Prevent anchoring and authority bias.
 - C) Comply with the Scrum Guide.
 - D) Make the meeting more fun.
+
+<details>
+<summary>Answer</summary>
+
+**B** — simultaneous reveal defeats anchoring (first number spoken) and authority bias (senior voice silencing others).
+
+</details>
 
 ---
 
@@ -47,6 +74,13 @@ Thirteen questions. Lectures closed. Aim for 11/13 before moving to Week 5. Answ
 - C) Let the senior developer decide.
 - D) Skip the story permanently.
 
+<details>
+<summary>Answer</summary>
+
+**B** — discuss the outliers and re-vote; the disagreement is the valuable signal. Never average (A) or decide by rank (C).
+
+</details>
+
 ---
 
 **Q6.** A *reference story* is:
@@ -55,6 +89,13 @@ Thirteen questions. Lectures closed. Aim for 11/13 before moving to Week 5. Answ
 - B) A completed, well-understood story the team anchors the scale to.
 - C) A story written by the Product Owner.
 - D) The first story of every Sprint.
+
+<details>
+<summary>Answer</summary>
+
+**B** — a finished, well-understood story used as the ruler for the scale.
+
+</details>
 
 ---
 
@@ -65,6 +106,13 @@ Thirteen questions. Lectures closed. Aim for 11/13 before moving to Week 5. Answ
 - C) The average hours worked per developer.
 - D) The number of stories in the backlog.
 
+<details>
+<summary>Answer</summary>
+
+**B** — points *completed* to the Definition of Done. Planned ≠ completed.
+
+</details>
+
 ---
 
 **Q8.** An 8-point story is "90% done" at Sprint end. Its contribution to velocity is:
@@ -73,6 +121,13 @@ Thirteen questions. Lectures closed. Aim for 11/13 before moving to Week 5. Answ
 - B) About 7 points.
 - C) 4 points.
 - D) 0 points.
+
+<details>
+<summary>Answer</summary>
+
+**D** — 0. Velocity counts only Done work; 90% done is not done.
+
+</details>
 
 ---
 
@@ -83,6 +138,13 @@ Thirteen questions. Lectures closed. Aim for 11/13 before moving to Week 5. Answ
 - C) A **range** of Sprints derived from low/average/high velocity.
 - D) Whatever the stakeholder wants to hear.
 
+<details>
+<summary>Answer</summary>
+
+**C** — a range of Sprints from low/avg/high velocity. A and B fake precision.
+
+</details>
+
 ---
 
 **Q10.** The difference between **velocity** and **capacity** is:
@@ -91,6 +153,13 @@ Thirteen questions. Lectures closed. Aim for 11/13 before moving to Week 5. Answ
 - B) Velocity is your typical throughput; capacity is what *this specific* Sprint can hold given who's available.
 - C) Capacity is measured in points; velocity is measured in hours.
 - D) Velocity is for managers; capacity is for developers.
+
+<details>
+<summary>Answer</summary>
+
+**B** — velocity = typical throughput; capacity = this specific Sprint's realistic hold.
+
+</details>
 
 ---
 
@@ -101,6 +170,13 @@ Thirteen questions. Lectures closed. Aim for 11/13 before moving to Week 5. Answ
 - C) Forecasting is easier than committing.
 - D) The Product Owner demanded it.
 
+<details>
+<summary>Answer</summary>
+
+**B** — "commit" made teams treat the forecast as a promise and behave badly to hit it; they now commit to the *Goal* and forecast the items.
+
+</details>
+
 ---
 
 **Q12.** A Sprint Goal should be:
@@ -109,6 +185,13 @@ Thirteen questions. Lectures closed. Aim for 11/13 before moving to Week 5. Answ
 - B) A single sentence describing the valuable *outcome* the Sprint pursues.
 - C) A promise to ship every selected story no matter what.
 - D) An estimate in hours.
+
+<details>
+<summary>Answer</summary>
+
+**B** — one sentence naming the outcome. A ticket list (A) is not a goal.
+
+</details>
 
 ---
 
@@ -119,27 +202,13 @@ Thirteen questions. Lectures closed. Aim for 11/13 before moving to Week 5. Answ
 - C) The Product Owner prefers round numbers.
 - D) Velocity must always exceed capacity.
 
----
-
-## Answer key
-
 <details>
-<summary>Reveal after attempting</summary>
+<summary>Answer</summary>
 
-1. **B** — a relative size blending effort, complexity, and uncertainty. Not hours, not value.
-2. **B** — we imagine the best-case path and ignore the base rate of things going wrong.
-3. **C** — growing gaps stop you pretending to precision the size doesn't support.
-4. **B** — simultaneous reveal defeats anchoring (first number spoken) and authority bias (senior voice silencing others).
-5. **B** — discuss the outliers and re-vote; the disagreement is the valuable signal. Never average (A) or decide by rank (C).
-6. **B** — a finished, well-understood story used as the ruler for the scale.
-7. **B** — points *completed* to the Definition of Done. Planned ≠ completed.
-8. **D** — 0. Velocity counts only Done work; 90% done is not done.
-9. **C** — a range of Sprints from low/avg/high velocity. A and B fake precision.
-10. **B** — velocity = typical throughput; capacity = this specific Sprint's realistic hold.
-11. **B** — "commit" made teams treat the forecast as a promise and behave badly to hit it; they now commit to the *Goal* and forecast the items.
-12. **B** — one sentence naming the outcome. A ticket list (A) is not a goal.
-13. **B** — filling to 100% leaves no slack; pull under capacity so a surprise doesn't cost you the Goal.
+**B** — filling to 100% leaves no slack; pull under capacity so a surprise doesn't cost you the Goal.
 
 </details>
 
 **Scoring:** 11+ → move to the mini-project and Week 5. 8–10 → re-read the lecture behind each miss. <8 → re-read all three lectures from the top; this week's ideas compound.
+
+---

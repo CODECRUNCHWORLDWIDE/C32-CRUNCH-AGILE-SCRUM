@@ -15,6 +15,14 @@ By the end of this week, you will be able to:
 - **Sequence** the five events with correct time-boxes and say what each inspects and adapts.
 - **Draw** the whole framework as one continuous feedback loop, and explain what breaks when any event is skipped.
 
+## Standards this week meets
+
+| Bar | What this week is measured against |
+| --- | --- |
+| University | `CS 3733` — Describe the roles, artifacts and events of an Agile framework and explain how they form one inspect-and-adapt loop. |
+| Industry | Join a team that says it runs Scrum, work out what is actually broken in it, and prescribe the first three things you would change on Monday. |
+| Beyond the bar | The diagnosis is done on a team's own unhappy account of itself and is judged on completeness — at least a dozen violations found across accountabilities, artifacts and events, each traced to the specific rule it breaks — `challenges/challenge-01-diagnose-broken-scrum.md` |
+
 ## How to navigate this week
 
 Work top to bottom — the pieces are numbered in teaching order. Read a lecture, then do its matching exercise while it's fresh.

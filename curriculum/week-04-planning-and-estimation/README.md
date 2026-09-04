@@ -18,6 +18,14 @@ By the end of this week, you will be able to:
 - **Calculate** Sprint capacity from real availability (people, days, time-off, meetings) and select a Sprint Backlog that fits.
 - **Run** a first Sprint Planning session end to end: a Sprint Goal, a set of selected items, and the capacity math that justifies the selection.
 
+## Standards this week meets
+
+| Bar | What this week is measured against |
+| --- | --- |
+| University | `ISM 4930` — Estimate work relatively and produce an iteration forecast from measured velocity and team capacity. |
+| Industry | Give a stakeholder a delivery forecast you can defend with the team's own throughput data, and hold the line between a forecast and a commitment when they are read as the same thing. |
+| Beyond the bar | A scripted estimation blow-up — one developer says 2, the other says 13 — that the learner has to mediate to a number both would sign, using the disagreement rather than the average as the output — `challenges/challenge-02-resolve-an-estimation-disagreement.md` |
+
 ## Prerequisites
 
 - **Week 1–3 of C32** complete. You need a backlog of INVEST user stories with acceptance criteria — you'll estimate it this week.

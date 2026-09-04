@@ -18,6 +18,14 @@ By the end of this week you can:
 - **Close the follow-through loop** — carry actions into the next sprint, revisit them, and measure whether they helped.
 - **Repair a broken retro** (one that's turned into blame) and **measure** whether your action items actually improved the team.
 
+## Standards this week meets
+
+| Bar | What this week is measured against |
+| --- | --- |
+| University | `ISM 4930` — Conduct an iteration review and a retrospective, and act on the results to change how the team works. |
+| Industry | Facilitate a retrospective for people who have sat through bad ones, and leave the room with a short list of action items that each have one named owner and a place on the board. |
+| Beyond the bar | The week asks whether the retro worked at all: action items are tracked as real issues, carried into the next sprint, and then measured against a before-and-after the learner has to collect — `challenges/challenge-02-measure-retro-impact.md` |
+
 ## Prerequisites
 
 - Weeks 1–5 of C32 complete: you can run a sprint on a **GitHub Projects** board with issues, a sprint field, and a Definition of Done.

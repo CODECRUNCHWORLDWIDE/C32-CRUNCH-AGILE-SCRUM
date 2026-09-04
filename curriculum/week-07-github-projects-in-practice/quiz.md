@@ -11,6 +11,13 @@ Twelve questions. Lectures closed. Aim for 10/12 before Week 8.
 - C) `area/`
 - D) `assignee/`
 
+<details>
+<summary>Answer</summary>
+
+**D** — the three axes are type, priority, area. Assignee is a built-in field, not a label axis.
+
+</details>
+
 ---
 
 **Q2.** Why prefix labels with `type/`, `priority/`, `area/`?
@@ -19,6 +26,13 @@ Twelve questions. Lectures closed. Aim for 10/12 before Week 8.
 - B) It makes the label list self-group and filters unambiguous.
 - C) It changes the label color automatically.
 - D) It's required for milestones to work.
+
+<details>
+<summary>Answer</summary>
+
+**B** — prefixes make labels group alphabetically and make filters unambiguous.
+
+</details>
 
 ---
 
@@ -29,6 +43,13 @@ Twelve questions. Lectures closed. Aim for 10/12 before Week 8.
 - C) Days elapsed vs. the due date.
 - D) Commits pushed.
 
+<details>
+<summary>Answer</summary>
+
+**B** — issues closed vs. total. It counts issues, not points — coarse but honest.
+
+</details>
+
 ---
 
 **Q4.** Which `gh label create` flag makes the command idempotent (safe to re-run)?
@@ -37,6 +58,13 @@ Twelve questions. Lectures closed. Aim for 10/12 before Week 8.
 - B) `--idempotent`
 - C) `--force`
 - D) `--update`
+
+<details>
+<summary>Answer</summary>
+
+**C** — `--force` updates an existing label instead of erroring, making the script re-runnable.
+
+</details>
 
 ---
 
@@ -47,6 +75,13 @@ Twelve questions. Lectures closed. Aim for 10/12 before Week 8.
 - C) One *view* (a layout) over the project's underlying table of items.
 - D) A deprecated feature.
 
+<details>
+<summary>Answer</summary>
+
+**C** — a board is one view/layout over the project's table. The *rows* are the truth.
+
+</details>
+
 ---
 
 **Q6.** You want recurring, dated two-week sprints as a project field. Which field type?
@@ -55,6 +90,13 @@ Twelve questions. Lectures closed. Aim for 10/12 before Week 8.
 - B) Date
 - C) Number
 - D) Iteration
+
+<details>
+<summary>Answer</summary>
+
+**D** — an iteration field generates recurring dated sprints.
+
+</details>
 
 ---
 
@@ -65,6 +107,13 @@ Twelve questions. Lectures closed. Aim for 10/12 before Week 8.
 - C) An assignee
 - D) A `Status` single-select
 
+<details>
+<summary>Answer</summary>
+
+**D** — `Status` is a project single-select field. Labels, milestones, and assignees live on the repo/issue.
+
+</details>
+
 ---
 
 **Q8.** The roadmap layout needs which of these to place bars on the timeline?
@@ -73,6 +122,13 @@ Twelve questions. Lectures closed. Aim for 10/12 before Week 8.
 - B) Date information — a date-field pair or an iteration field.
 - C) A milestone on every item.
 - D) At least one closed issue.
+
+<details>
+<summary>Answer</summary>
+
+**B** — date info: a Start/Target date-field pair or an iteration field.
+
+</details>
 
 ---
 
@@ -83,6 +139,13 @@ Twelve questions. Lectures closed. Aim for 10/12 before Week 8.
 - C) Item closed / PR merged → Status: Done.
 - D) Code changes requested → In Progress.
 
+<details>
+<summary>Answer</summary>
+
+**C** — Item closed / PR merged → Done makes "close the issue" and "move the card" the same action.
+
+</details>
+
 ---
 
 **Q10.** Why can't the default `GITHUB_TOKEN` power `actions/add-to-project`?
@@ -91,6 +154,13 @@ Twelve questions. Lectures closed. Aim for 10/12 before Week 8.
 - B) It lacks permission to write to Projects; you need a PAT with project scope.
 - C) Projects don't support Actions.
 - D) It only works on private repos.
+
+<details>
+<summary>Answer</summary>
+
+**B** — the default token can't write Projects; use a PAT (or fine-grained token) with project scope stored as a secret.
+
+</details>
 
 ---
 
@@ -101,6 +171,13 @@ Twelve questions. Lectures closed. Aim for 10/12 before Week 8.
 - C) Both REST and GraphQL.
 - D) There is no API.
 
+<details>
+<summary>Answer</summary>
+
+**B** — the new Projects API is GraphQL only; there's no REST endpoint for it.
+
+</details>
+
 ---
 
 **Q12.** What does a **burn-up** chart show that a milestone progress bar does not?
@@ -110,26 +187,13 @@ Twelve questions. Lectures closed. Aim for 10/12 before Week 8.
 - C) The exact due date.
 - D) Code coverage.
 
----
-
-## Answer key
-
 <details>
-<summary>Reveal after attempting</summary>
+<summary>Answer</summary>
 
-1. **D** — the three axes are type, priority, area. Assignee is a built-in field, not a label axis.
-2. **B** — prefixes make labels group alphabetically and make filters unambiguous.
-3. **B** — issues closed vs. total. It counts issues, not points — coarse but honest.
-4. **C** — `--force` updates an existing label instead of erroring, making the script re-runnable.
-5. **C** — a board is one view/layout over the project's table. The *rows* are the truth.
-6. **D** — an iteration field generates recurring dated sprints.
-7. **D** — `Status` is a project single-select field. Labels, milestones, and assignees live on the repo/issue.
-8. **B** — date info: a Start/Target date-field pair or an iteration field.
-9. **C** — Item closed / PR merged → Done makes "close the issue" and "move the card" the same action.
-10. **B** — the default token can't write Projects; use a PAT (or fine-grained token) with project scope stored as a secret.
-11. **B** — the new Projects API is GraphQL only; there's no REST endpoint for it.
-12. **B** — a burn-up plots total scope and completed work over time, so scope creep (the total line jumping) is visible.
+**B** — a burn-up plots total scope and completed work over time, so scope creep (the total line jumping) is visible.
 
 </details>
 
 If you scored 10+: ship the mini-project. 8–9: re-read the missed lecture sections. <8: re-read Lectures 2 and 3 from the top.
+
+---

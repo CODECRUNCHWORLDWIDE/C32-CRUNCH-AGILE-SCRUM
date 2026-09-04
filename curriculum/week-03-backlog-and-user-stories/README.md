@@ -19,6 +19,14 @@ By the end of this week, you will be able to:
 - **Define** a team **Definition of Ready** and use it as a gate before planning.
 - **Split** an oversized story by workflow steps, by data/CRUD variations, and by effort/simple-first — and pick the split that keeps each slice valuable.
 
+## Standards this week meets
+
+| Bar | What this week is measured against |
+| --- | --- |
+| University | `CEN 4010` — Capture requirements as user stories with acceptance criteria and maintain an ordered product backlog. |
+| Industry | Turn a stakeholder's vague idea into an ordered backlog a team could start on Monday, every top item small enough to finish inside one sprint and testable enough to argue about. |
+| Beyond the bar | One oversized story is split three different ways — by workflow step, by data variation, and simple-first — and the learner has to say which split keeps every slice worth shipping on its own — `exercises/exercise-03-split-an-oversized-story.md` |
+
 ## Prerequisites
 
 - Week 1 (Why Agile) and Week 2 (The Scrum framework) completed. You should be able to name the three accountabilities, three artifacts, and five events.

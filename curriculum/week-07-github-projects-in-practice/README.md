@@ -17,6 +17,14 @@ By the end of this week you will be able to:
 - **Automate** the harder cases with `actions/add-to-project` and the `gh` CLI + GraphQL when the built-ins run out.
 - **Read** the Insights charts: a burn-up, a status breakdown, and a custom chart by priority.
 
+## Standards this week meets
+
+| Bar | What this week is measured against |
+| --- | --- |
+| University | `CS 3300` — Coordinate a team's work through version control and an issue-tracking system. |
+| Industry | Set up the tracker a team will inherit from you: a label and milestone scheme still legible past two hundred issues, board, table and roadmap views over one dataset, and enough automation that the board maintains itself. |
+| Beyond the bar | Triage is automated three tiers deep — issue-template default labels, an Actions workflow on `issues: [opened]`, then the Projects GraphQL API through `gh` when the built-ins run out — `challenges/challenge-02-issue-triage-automation.md` |
+
 ## Prerequisites
 
 - A free **GitHub account** and the **`gh` CLI** installed and authenticated (`gh auth login`). Check with `gh auth status`.

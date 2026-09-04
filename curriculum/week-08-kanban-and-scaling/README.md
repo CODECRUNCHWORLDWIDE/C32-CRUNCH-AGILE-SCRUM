@@ -19,6 +19,14 @@ By the end of this week, you will be able to:
 - **Assess** the honest trade-offs of the major scaling frameworks — SAFe, LeSS, Scrum@Scale — without the marketing and without the reflexive contempt.
 - **Write** a professional process proposal that a real team lead would accept.
 
+## Standards this week meets
+
+| Bar | What this week is measured against |
+| --- | --- |
+| University | `CS 2340` — Compare software process models and justify the one chosen for a given project's constraints. |
+| Industry | Write the process proposal a new team lead is expected to produce in their first weeks: framework, board, work-in-progress limits, metrics and cadence, with the alternatives ruled out by name rather than ignored. |
+| Beyond the bar | Flow is measured instead of asserted — lead time, cycle time, throughput and work-in-progress computed from raw start and finish dates, sanity-checked against Little's Law, and read off a cumulative flow diagram — `exercises/exercise-02-compute-flow-metrics.md` |
+
 ## Prerequisites
 
 - **C32 Weeks 1–7** complete. You have run at least one sprint on a GitHub Projects board, written INVEST stories, estimated with points, and facilitated a retro. This week assumes all of that.

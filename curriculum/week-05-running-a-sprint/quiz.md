@@ -11,6 +11,13 @@ Thirteen questions. Lectures closed. Aim for 11/13 before Week 6.
 - C) A commitment tied to the Increment.
 - D) An estimate of the sprint's total story points.
 
+<details>
+<summary>Answer</summary>
+
+**B** — the Sprint Goal is the commitment tied to the Sprint Backlog. (Product Goal ↔ Product Backlog; Definition of Done ↔ Increment.)
+
+</details>
+
 ---
 
 **Q2.** Which of these is an actual Sprint Goal, not an inventory?
@@ -19,6 +26,13 @@ Thirteen questions. Lectures closed. Aim for 11/13 before Week 6.
 - B) "Finish the checkout stuff and some bugs."
 - C) "So that a returning shopper can check out with a saved card, deliver saved-card purchase end to end."
 - D) "Work on payments this sprint."
+
+<details>
+<summary>Answer</summary>
+
+**C** — the only outcome-shaped statement; the rest are inventories or vague.
+
+</details>
 
 ---
 
@@ -29,6 +43,13 @@ Thirteen questions. Lectures closed. Aim for 11/13 before Week 6.
 - C) ignores
 - D) freezes
 
+<details>
+<summary>Answer</summary>
+
+**A** — the team *forecasts* the items; it *commits* to the goal.
+
+</details>
+
 ---
 
 **Q4.** A developer discovers on day 3 that a planned task is redundant and swaps it for a smaller task that better serves the same goal. This is:
@@ -37,6 +58,13 @@ Thirteen questions. Lectures closed. Aim for 11/13 before Week 6.
 - B) Legitimate re-planning — the Sprint Backlog is the Developers' plan.
 - C) Only allowed with the Product Owner's written approval.
 - D) A reason to cancel the sprint.
+
+<details>
+<summary>Answer</summary>
+
+**B** — legitimate re-planning; the Sprint Backlog is the Developers' living plan, and the goal is unchanged.
+
+</details>
 
 ---
 
@@ -47,6 +75,13 @@ Thirteen questions. Lectures closed. Aim for 11/13 before Week 6.
 - C) The Product Owner, if the Sprint Goal becomes obsolete.
 - D) Any stakeholder with enough authority.
 
+<details>
+<summary>Answer</summary>
+
+**C** — only the Product Owner cancels a sprint, and only when the Sprint Goal becomes obsolete. Rare and expensive.
+
+</details>
+
 ---
 
 **Q6.** The single guiding rule for mid-sprint changes is:
@@ -55,6 +90,13 @@ Thirteen questions. Lectures closed. Aim for 11/13 before Week 6.
 - B) "No changes are made that would endanger the Sprint Goal."
 - C) "All changes must be approved by the Scrum Master."
 - D) "Changes are fine as long as velocity allows."
+
+<details>
+<summary>Answer</summary>
+
+**B** — "No changes are made that would endanger the Sprint Goal." Not "no changes."
+
+</details>
 
 ---
 
@@ -65,6 +107,13 @@ Thirteen questions. Lectures closed. Aim for 11/13 before Week 6.
 - C) The Product Owner to reprioritize the backlog.
 - D) Status reporting to stakeholders.
 
+<details>
+<summary>Answer</summary>
+
+**B** — the Developers' event to inspect and adapt toward the goal; others attend as guests.
+
+</details>
+
 ---
 
 **Q8.** Why did the 2020 Scrum Guide drop the mandatory three-question format?
@@ -73,6 +122,13 @@ Thirteen questions. Lectures closed. Aim for 11/13 before Week 6.
 - B) Teams turned it into status theatre instead of re-planning.
 - C) Fifteen minutes wasn't enough for three questions.
 - D) It was replaced by a written-only format.
+
+<details>
+<summary>Answer</summary>
+
+**B** — the three questions decayed into status theatre; the fix is to walk the board around items, not people.
+
+</details>
 
 ---
 
@@ -83,6 +139,13 @@ Thirteen questions. Lectures closed. Aim for 11/13 before Week 6.
 - C) End the standup early.
 - D) Ask everyone to weigh in on the bug.
 
+<details>
+<summary>Answer</summary>
+
+**B** — parking lot; keep the timebox, let the interested parties dive deep afterward.
+
+</details>
+
 ---
 
 **Q10.** "Stop starting, start finishing" is the rallying cry for:
@@ -91,6 +154,13 @@ Thirteen questions. Lectures closed. Aim for 11/13 before Week 6.
 - B) Limiting work-in-progress so items actually get completed.
 - C) Starting every item on day one.
 - D) Assigning one item per developer for the whole sprint.
+
+<details>
+<summary>Answer</summary>
+
+**B** — limiting WIP so work finishes; finishing beats starting for delivering value.
+
+</details>
 
 ---
 
@@ -101,6 +171,13 @@ Thirteen questions. Lectures closed. Aim for 11/13 before Week 6.
 - C) The estimates were too low.
 - D) The sprint was cancelled.
 
+<details>
+<summary>Answer</summary>
+
+**B** — starting without finishing; the classic WIP-sprawl symptom.
+
+</details>
+
 ---
 
 **Q12.** A **burnup** chart shows something a **burndown** hides. What?
@@ -109,6 +186,13 @@ Thirteen questions. Lectures closed. Aim for 11/13 before Week 6.
 - B) Changes in total scope (scope creep) as a moving ceiling.
 - C) The Definition of Done.
 - D) The number of open pull requests.
+
+<details>
+<summary>Answer</summary>
+
+**B** — a burnup draws scope as its own line, so added scope is visible as a rising ceiling; a burndown hides it as "less progress."
+
+</details>
 
 ---
 
@@ -119,27 +203,13 @@ Thirteen questions. Lectures closed. Aim for 11/13 before Week 6.
 - C) Git branches.
 - D) Labels on each issue.
 
----
-
-## Answer key
-
 <details>
-<summary>Reveal after attempting</summary>
+<summary>Answer</summary>
 
-1. **B** — the Sprint Goal is the commitment tied to the Sprint Backlog. (Product Goal ↔ Product Backlog; Definition of Done ↔ Increment.)
-2. **C** — the only outcome-shaped statement; the rest are inventories or vague.
-3. **A** — the team *forecasts* the items; it *commits* to the goal.
-4. **B** — legitimate re-planning; the Sprint Backlog is the Developers' living plan, and the goal is unchanged.
-5. **C** — only the Product Owner cancels a sprint, and only when the Sprint Goal becomes obsolete. Rare and expensive.
-6. **B** — "No changes are made that would endanger the Sprint Goal." Not "no changes."
-7. **B** — the Developers' event to inspect and adapt toward the goal; others attend as guests.
-8. **B** — the three questions decayed into status theatre; the fix is to walk the board around items, not people.
-9. **B** — parking lot; keep the timebox, let the interested parties dive deep afterward.
-10. **B** — limiting WIP so work finishes; finishing beats starting for delivering value.
-11. **B** — starting without finishing; the classic WIP-sprawl symptom.
-12. **B** — a burnup draws scope as its own line, so added scope is visible as a rising ceiling; a burndown hides it as "less progress."
-13. **B** — columns are the options of a single-select field (`Status`); dragging a card just changes the field.
+**B** — columns are the options of a single-select field (`Status`); dragging a card just changes the field.
 
 </details>
 
 If you scored 11+: run the mini-project. 8–10: re-read the lecture behind each miss. <8: re-read all three lectures before moving on.
+
+---

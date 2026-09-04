@@ -11,6 +11,13 @@ Thirteen questions on the Scrum framework — accountabilities, artifacts, event
 - C) A committee of stakeholders.
 - D) As many as needed.
 
+<details>
+<summary>Answer</summary>
+
+**B** — exactly one person; value dies by committee.
+
+</details>
+
 ---
 
 **Q2.** The Scrum Master is best described as:
@@ -19,6 +26,13 @@ Thirteen questions on the Scrum framework — accountabilities, artifacts, event
 - B) The person who assigns tasks each Sprint.
 - C) A leader who serves the team and is accountable for its effectiveness.
 - D) A secretary who books rooms and updates the board.
+
+<details>
+<summary>Answer</summary>
+
+**C** — a servant-leader accountable for the team's effectiveness. Not a manager, not a secretary.
+
+</details>
 
 ---
 
@@ -29,6 +43,13 @@ Thirteen questions on the Scrum framework — accountabilities, artifacts, event
 - C) A Developer.
 - D) Not part of the Scrum Team.
 
+<details>
+<summary>Answer</summary>
+
+**C** — a Developer; the term covers everyone who builds the Increment, not just programmers.
+
+</details>
+
 ---
 
 **Q4.** Which artifact is committed to the **Product Goal**?
@@ -37,6 +58,13 @@ Thirteen questions on the Scrum framework — accountabilities, artifacts, event
 - B) Increment.
 - C) Product Backlog.
 - D) Definition of Done.
+
+<details>
+<summary>Answer</summary>
+
+**C** — the Product Backlog is committed to the Product Goal.
+
+</details>
 
 ---
 
@@ -47,6 +75,13 @@ Thirteen questions on the Scrum framework — accountabilities, artifacts, event
 - C) The entire Product Backlog.
 - D) A fixed contract from the Product Owner.
 
+<details>
+<summary>Answer</summary>
+
+**A** — the why (Sprint Goal), the what (items), the how (plan). It's *by the Developers, for the Developers*.
+
+</details>
+
 ---
 
 **Q6.** An item can be part of the Increment only when it:
@@ -55,6 +90,13 @@ Thirteen questions on the Scrum framework — accountabilities, artifacts, event
 - B) Meets the Definition of Done.
 - C) The Product Owner has seen it.
 - D) Has been demoed.
+
+<details>
+<summary>Answer</summary>
+
+**B** — it must meet the Definition of Done; anything less isn't part of the Increment.
+
+</details>
 
 ---
 
@@ -65,6 +107,13 @@ Thirteen questions on the Scrum framework — accountabilities, artifacts, event
 - C) Committing to the Goal (not the exact items) gives the Developers flexibility in scope.
 - D) Only the Scrum Master may change it.
 
+<details>
+<summary>Answer</summary>
+
+**C** — you commit to the Goal, so items can be renegotiated with the PO as long as the Goal holds.
+
+</details>
+
 ---
 
 **Q8.** The Daily Scrum is:
@@ -73,6 +122,13 @@ Thirteen questions on the Scrum framework — accountabilities, artifacts, event
 - B) A 15-minute event for the Developers to inspect progress and re-plan toward the Sprint Goal.
 - C) A one-hour problem-solving session.
 - D) Held only when someone is blocked.
+
+<details>
+<summary>Answer</summary>
+
+**B** — a 15-minute planning event for the Developers, not a status report.
+
+</details>
 
 ---
 
@@ -83,6 +139,13 @@ Thirteen questions on the Scrum framework — accountabilities, artifacts, event
 - C) The Sprint Review.
 - D) The Daily Scrum.
 
+<details>
+<summary>Answer</summary>
+
+**B** — the Sprint contains Planning, the Daily Scrums, the work, the Review, and the Retrospective.
+
+</details>
+
 ---
 
 **Q10.** The primary output of the Sprint Review is:
@@ -91,6 +154,13 @@ Thirteen questions on the Scrum framework — accountabilities, artifacts, event
 - B) The Sprint Goal.
 - C) An adapted Product Backlog.
 - D) The Retrospective action items.
+
+<details>
+<summary>Answer</summary>
+
+**C** — an adapted Product Backlog, which feeds the next Sprint Planning. (Acceptance is settled earlier by the DoD, not at the Review.)
+
+</details>
 
 ---
 
@@ -101,6 +171,13 @@ Thirteen questions on the Scrum framework — accountabilities, artifacts, event
 - C) How the team worked — its process and interactions.
 - D) The stakeholders' feedback.
 
+<details>
+<summary>Answer</summary>
+
+**C** — the Retrospective inspects *how the team worked*; every other event inspects the product.
+
+</details>
+
 ---
 
 **Q12.** Who can cancel a Sprint, and when?
@@ -109,6 +186,13 @@ Thirteen questions on the Scrum framework — accountabilities, artifacts, event
 - B) The Product Owner, if the Sprint Goal becomes obsolete.
 - C) Any Developer, at any time.
 - D) The manager, at the Review.
+
+<details>
+<summary>Answer</summary>
+
+**B** — only the Product Owner, and only if the Sprint Goal becomes obsolete. It's rare.
+
+</details>
 
 ---
 
@@ -119,27 +203,13 @@ Thirteen questions on the Scrum framework — accountabilities, artifacts, event
 - C) The Sprint's fixed length.
 - D) The Daily Scrum time-box.
 
----
-
-## Answer key
-
 <details>
-<summary>Reveal after attempting</summary>
+<summary>Answer</summary>
 
-1. **B** — exactly one person; value dies by committee.
-2. **C** — a servant-leader accountable for the team's effectiveness. Not a manager, not a secretary.
-3. **C** — a Developer; the term covers everyone who builds the Increment, not just programmers.
-4. **C** — the Product Backlog is committed to the Product Goal.
-5. **A** — the why (Sprint Goal), the what (items), the how (plan). It's *by the Developers, for the Developers*.
-6. **B** — it must meet the Definition of Done; anything less isn't part of the Increment.
-7. **C** — you commit to the Goal, so items can be renegotiated with the PO as long as the Goal holds.
-8. **B** — a 15-minute planning event for the Developers, not a status report.
-9. **B** — the Sprint contains Planning, the Daily Scrums, the work, the Review, and the Retrospective.
-10. **C** — an adapted Product Backlog, which feeds the next Sprint Planning. (Acceptance is settled earlier by the DoD, not at the Review.)
-11. **C** — the Retrospective inspects *how the team worked*; every other event inspects the product.
-12. **B** — only the Product Owner, and only if the Sprint Goal becomes obsolete. It's rare.
-13. **C** — the Sprint has a fixed length; you don't extend it because you're not done. Unfinished work returns to the backlog.
+**C** — the Sprint has a fixed length; you don't extend it because you're not done. Unfinished work returns to the backlog.
 
 </details>
 
 If you scored 11+: move to the mini-project. 8–10: re-read the missed lecture's relevant section. <8: re-read all three lectures' "Check yourself" lists and try again.
+
+---

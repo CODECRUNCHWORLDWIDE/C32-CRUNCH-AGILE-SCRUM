@@ -21,6 +21,14 @@ By the end of this week, you will be able to:
 - **Judge honestly** where Agile does not fit: fixed-scope fixed-price contracts, safety-critical/regulated systems, and tiny solo work.
 - **Re-plan** a waterfall-style project as an iterative, feedback-driven one — and defend the change with evidence.
 
+## Standards this week meets
+
+| Bar | What this week is measured against |
+| --- | --- |
+| University | `ISM 4930` — Explain the motivation for iterative, incremental delivery and state the values and principles behind it. |
+| Industry | Take a plan somebody else already wrote, re-plan it as a sequence of small releases with feedback between them, and defend the change to the person whose plan it was. |
+| Beyond the bar | The course makes the learner build the strongest case against its own subject — fixed-scope fixed-price contracts, safety-critical and regulated systems, and small solo work, argued with evidence rather than dismissed — `challenges/challenge-02-argue-against-agile.md` |
+
 ## Prerequisites
 
 - You have built at least one small software project (solo or on a team). No prior process or project-management experience is assumed.
